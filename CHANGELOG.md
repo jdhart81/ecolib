@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.16.0 (2026-12-08)
+
+Added 1 module (6 theorems):
+
+- `EcoLib.Foundations.P10InventoryPartition` (2026-12-08_P10)
+
 ## 0.15.0 (2026-11-28)
 
 Added 1 module (4 theorems):

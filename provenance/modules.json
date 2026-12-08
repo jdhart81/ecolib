@@ -2159,6 +2159,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.16.0",
+   "certification": {
+    "evidence": "runs/2026-12-08_P10/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P10.InventoryPartition"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P10/InventoryPartition.lean",
+     "sha256": "84bb6f0fe49f2ebfa87e722c3627bdca2721ea5923e61e4965e0a2865f9931ff"
+    },
+    {
+     "file": "runs/2026-12-08_P10/proofs/P10.InventoryPartition.lean",
+     "sha256": "be3d1d0f1690c15ea539ce87ae8fc3c28b83860bf107ed44e49e0a9da333e2c9"
+    }
+   ],
+   "fingerprint": "93768152e3ac3d6d4f1cbca3605ae44633c7201555d0295b8153ba7df0f07344",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P10InventoryPartition",
+   "public_since": "2026-12-08",
+   "rid": "record:P10.InventoryPartition",
+   "schema": "ecolib-module/1",
+   "sha256": "4ec4c509060751f34bb8466bd09a15b3f9a4dc8738f53530e69bbe50ec847c68",
+   "source_commit": "59f5f25dc6e0c244048e10494c12c0b1242f8875",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-08_P10",
+   "theorems": 6,
+   "title": "Inventory Arithmetic for Greenhouse-Gas Ledgers: A Lean Proof of the Scope Partition, Additivity, Monotonicity and Unit Scaling",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.1.0",
    "certification": {
     "evidence": "runs/2026-10-28_P1/certification.json",
@@ -4758,6 +4794,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-11-28",
- "version": "0.15.0"
+ "updated": "2026-12-08",
+ "version": "0.16.0"
 }
