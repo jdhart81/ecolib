@@ -2519,6 +2519,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.17.0",
+   "certification": {
+    "evidence": "runs/2026-12-09_P9/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P9.SoilTurnover"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P9/SoilTurnover.lean",
+     "sha256": "5c1866574106f51028a343f9a7e8ea4cfd544faa933417c17ba66dd86cf7ac0d"
+    },
+    {
+     "file": "runs/2026-12-09_P9/proofs/P9.SoilTurnover.lean",
+     "sha256": "9110331fa9d070c2115d630eb2625dcf3b59501400522284f454f7686963b7d0"
+    }
+   ],
+   "fingerprint": "df032be52063c06613b0025c30e9db77f8d341d6b72d6a459e1cbdaf4af06800",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P9SoilTurnover",
+   "public_since": "2026-12-09",
+   "rid": "record:P9.SoilTurnover",
+   "schema": "ecolib-module/1",
+   "sha256": "788a259e51fe31c79943d151e8ba06033663aa69ad02ad50a9e079fc172deb92",
+   "source_commit": "9565c8c28c8057383d5e36ff6971883d398c275f",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-09_P9",
+   "theorems": 3,
+   "title": "One-Pool Soil Carbon Turnover in Lean: Steady State, Geometric Approach and Sensitivity",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.1.0",
    "certification": {
     "evidence": "series/TCT.lean",
@@ -4794,6 +4830,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-08",
- "version": "0.16.0"
+ "updated": "2026-12-09",
+ "version": "0.17.0"
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.17.0 (2026-12-09)
+
+Added 1 module (3 theorems):
+
+- `EcoLib.Foundations.P9SoilTurnover` (2026-12-09_P9)
+
 ## 0.16.0 (2026-12-08)
 
 Added 1 module (6 theorems):
