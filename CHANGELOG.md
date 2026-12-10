@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.18.0 (2026-12-10)
+
+Added 1 module (6 theorems):
+
+- `EcoLib.Foundations.P8LandEquivalentRatio` (2026-12-10_P8)
+
 ## 0.17.0 (2026-12-09)
 
 Added 1 module (3 theorems):

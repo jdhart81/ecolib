@@ -2519,6 +2519,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.18.0",
+   "certification": {
+    "evidence": "runs/2026-12-10_P8/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P8.LandEquivalentRatio"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P8/LandEquivalentRatio.lean",
+     "sha256": "62a6153a54e63ce460ff237a7c49f7727553c43d01e09885be13cfa1d8d67083"
+    },
+    {
+     "file": "runs/2026-12-10_P8/proofs/P8.LandEquivalentRatio.lean",
+     "sha256": "18e76c4ab275b8a0ca3a65a1fb2fe943388dbc5743aac93bbdfaa221660c9e59"
+    }
+   ],
+   "fingerprint": "119c9953ce819f56b0400a1b9cc67f46443d3beb8cf7ee09417f7b4329c83c3f",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P8LandEquivalentRatio",
+   "public_since": "2026-12-10",
+   "rid": "record:P8.LandEquivalentRatio",
+   "schema": "ecolib-module/1",
+   "sha256": "d8d3b1a080ada9391f07be184f1370d5a173013d8524073104b9c7371800b52c",
+   "source_commit": "a90a2507bbc7f9f7d3bf63cd4d7f287731b91086",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-10_P8",
+   "theorems": 6,
+   "title": "The land equivalent ratio is the least matching sole-crop area: a Lean proof, with the shared light budget as the next target",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.17.0",
    "certification": {
     "evidence": "runs/2026-12-09_P9/certification.json",
@@ -4830,6 +4866,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-09",
- "version": "0.17.0"
+ "updated": "2026-12-10",
+ "version": "0.18.0"
 }
