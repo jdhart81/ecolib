@@ -1,5 +1,7 @@
 # EcoLib
 
+**Part of [Viridis Conservation](https://viridisconservation.com).** Read the research findings at [viridisconservation.com/research](https://viridisconservation.com/research).
+
 EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.17.0 holds 151 modules and 1943 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
 
 The [Eco-Lean Bench](https://huggingface.co/datasets/viridis-research/eco-lean-bench) is the companion AI benchmark (the same kind of results with the proofs removed). EcoLib is the library you import: the proofs themselves.
