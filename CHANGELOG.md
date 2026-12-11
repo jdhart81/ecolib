@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.19.0 (2026-12-11)
+
+Added 1 module (4 theorems):
+
+- `EcoLib.Foundations.P11WaterBalance` (2026-12-11_P11)
+
 ## 0.18.0 (2026-12-10)
 
 Added 1 module (6 theorems):

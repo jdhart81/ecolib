@@ -2195,6 +2195,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.19.0",
+   "certification": {
+    "evidence": "runs/2026-12-11_P11/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P11.WaterBalance"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P11/WaterBalance.lean",
+     "sha256": "ae3985eef6d9f020cb88dae069befadf18490b054073e8069aa3c18464a6357c"
+    },
+    {
+     "file": "runs/2026-12-11_P11/proofs/P11.WaterBalance.lean",
+     "sha256": "6ee1497366be4e4ee0da4595530ee852972bcc6e0f7c855faedd935a167e75ce"
+    }
+   ],
+   "fingerprint": "a3adec1330500d27f436841b7b667c8c7db214d708c2bea991bcc3f144d23c3f",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P11WaterBalance",
+   "public_since": "2026-12-11",
+   "rid": "record:P11.WaterBalance",
+   "schema": "ecolib-module/1",
+   "sha256": "4dfca62253105ca14ce777213e788839021212e3ed5055fefcfaa6b576e40754",
+   "source_commit": "e91f4c32a8725d2d4d1e321f16e88d74c293c4ea",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-11_P11",
+   "theorems": 4,
+   "title": "A Lean proof of the telescoping catchment water balance and its runoff bound",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.1.0",
    "certification": {
     "evidence": "runs/2026-10-28_P1/certification.json",
@@ -4866,6 +4902,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-10",
- "version": "0.18.0"
+ "updated": "2026-12-11",
+ "version": "0.19.0"
 }

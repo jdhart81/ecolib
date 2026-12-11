@@ -1339,6 +1339,10 @@
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P10InventoryPartition", "name": "ViridisStatements.P10.InventoryPartition.Proof.nonneg", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P10InventoryPartition", "name": "ViridisStatements.P10.InventoryPartition.Proof.scaling", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P10InventoryPartition", "name": "ViridisStatements.P10.InventoryPartition.Proof.scope_partition", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P11WaterBalance", "name": "ViridisStatements.P11.WaterBalance.Proof.main", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P11WaterBalance", "name": "ViridisStatements.P11.WaterBalance.Proof.runoff_le", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P11WaterBalance", "name": "ViridisStatements.P11.WaterBalance.Proof.split", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P11WaterBalance", "name": "ViridisStatements.P11.WaterBalance.Proof.telescope", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P1BitQuad", "name": "ViridisStatements.P1.BitQuad.Proof.card_shift", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P1BitQuad", "name": "ViridisStatements.P1.BitQuad.Proof.main", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Quot.sound", "propext"], "module": "EcoLib.Foundations.P1BitQuad", "name": "ViridisStatements.P1.BitQuad.Proof.mem_corners", "schema": "ecolib-theorem/1", "stated": true}
