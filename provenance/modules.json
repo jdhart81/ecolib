@@ -4104,6 +4104,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.20.0",
+   "certification": {
+    "evidence": "runs/2026-12-12_P12/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P12.StoichiometricCeiling"
+   },
+   "deps": [],
+   "domain": "Restoration",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P12/StoichiometricCeiling.lean",
+     "sha256": "9568fea86f0864df3d97287d12d42110631ca8da78b9f67c1595dbed4cc07197"
+    },
+    {
+     "file": "runs/2026-12-12_P12/proofs/P12.StoichiometricCeiling.lean",
+     "sha256": "f1c20b7fbeb6e8bff9497066051bc6a037d747f50373299251158fcbe385ba0d"
+    }
+   ],
+   "fingerprint": "d9b3205650e3559f8d823216a950559af97766da209582d2c8d316f37b3ebc2c",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Restoration.P12StoichiometricCeiling",
+   "public_since": "2026-12-12",
+   "rid": "record:P12.StoichiometricCeiling",
+   "schema": "ecolib-module/1",
+   "sha256": "5bb62c53dd4a6280e0b6303898dd1bad2908f60ead7950316f4b327d52be5ad9",
+   "source_commit": "f750199fdff05093ed88b89719f253feb9057822",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-12_P12",
+   "theorems": 3,
+   "title": "The Stoichiometric Ceiling on Forest Carbon Gain: A Lean Proof for a Carbon-Nitrogen Accounting Kernel",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.1.0",
    "certification": {
     "evidence": "runs/2026-11-01_P2/certification.json",
@@ -4902,6 +4938,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-11",
- "version": "0.19.0"
+ "updated": "2026-12-12",
+ "version": "0.20.0"
 }

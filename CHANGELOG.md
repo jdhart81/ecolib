@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.20.0 (2026-12-12)
+
+Added 1 module (3 theorems):
+
+- `EcoLib.Restoration.P12StoichiometricCeiling` (2026-12-12_P12)
+
 ## 0.19.0 (2026-12-11)
 
 Added 1 module (4 theorems):

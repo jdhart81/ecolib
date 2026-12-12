@@ -126,6 +126,7 @@ import EcoLib.Restoration.EcopoieticSuccession
 import EcoLib.Restoration.ForestNucleation
 import EcoLib.Restoration.FragmentationHysteresis
 import EcoLib.Restoration.MutualistCoestablishment
+import EcoLib.Restoration.P12StoichiometricCeiling
 import EcoLib.Restoration.P2Afforestation
 import EcoLib.Restoration.P2CarbonContinuity
 import EcoLib.Restoration.P2Restoration

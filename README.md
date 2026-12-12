@@ -2,7 +2,7 @@
 
 **Part of [Viridis Conservation](https://viridisconservation.com).** Read the research findings at [viridisconservation.com/findings](https://viridisconservation.com/findings).
 
-EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.19.0 holds 153 modules and 1953 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
+EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.20.0 holds 154 modules and 1956 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
 
 The [Eco-Lean Bench](https://huggingface.co/datasets/viridis-research/eco-lean-bench) is the companion AI benchmark (the same kind of results with the proofs removed). EcoLib is the library you import: the proofs themselves.
 
@@ -14,7 +14,7 @@ In your `lakefile.toml`:
 [[require]]
 name = "ecolib"
 git = "https://github.com/jdhart81/ecolib"
-rev = "v0.19.0"
+rev = "v0.20.0"
 ```
 
 Then `import EcoLib` for everything, or one module, for example `import EcoLib.Alignment.CertificationComplexity`. EcoLib pins Lean `v4.28.0` and Mathlib `8f9d9cff6bd7`; run `lake exe cache get` before building.
@@ -48,7 +48,7 @@ The Intelligence Bound (dI/dt <= P*D/(k_B T ln 2)) is a conjecture. Theorems her
 | The Intelligence Bound and information-rate limits (conjecture-conditional) (`EcoLib.IntelligenceBound`) | 16 | 116 |
 | D-Score parcel scoring and ranking (`EcoLib.DScore`) | 5 | 41 |
 | Habitat corridors and HDFM forest management (`EcoLib.Corridors`) | 14 | 156 |
-| Restoration, afforestation and ecological succession (`EcoLib.Restoration`) | 19 | 252 |
+| Restoration, afforestation and ecological succession (`EcoLib.Restoration`) | 20 | 255 |
 | Thermodynamic economics, prices and allocation (`EcoLib.Economics`) | 12 | 188 |
 | Monitoring, detection and early warning (`EcoLib.Monitoring`) | 6 | 119 |
 | Learning, cognition and attention (`EcoLib.Learning`) | 16 | 165 |
@@ -111,6 +111,7 @@ The Intelligence Bound (dI/dt <= P*D/(k_B T ln 2)) is a conjecture. Theorems her
 - `EcoLib.Restoration.ForestNucleation`: Restoration — nucleation planting design (critical cluster size n* + go/no-go). 4 theorems; source jdhart81/viridis-canon series/ForestNucleation.lean.
 - `EcoLib.Restoration.FragmentationHysteresis` (conjecture-conditional). 30 theorems; source jdhart81/viridis-canon series/FragmentationHysteresis.lean.
 - `EcoLib.Restoration.MutualistCoestablishment` (conjecture-conditional). 15 theorems; source jdhart81/viridis-canon series/MutualistCoestablishment.lean.
+- `EcoLib.Restoration.P12StoichiometricCeiling`: The Stoichiometric Ceiling on Forest Carbon Gain: A Lean Proof for a Carbon-Nitrogen Accounting Kernel. 3 theorems; source jdhart81/viridis-research 2026-12-12_P12.
 - `EcoLib.Restoration.P2Afforestation`: Re-certifying the Viridis OS Decision Kernels: A Lean Proof of the Afforestation Seeding Core. 3 theorems; source jdhart81/viridis-research 2026-11-01_P2.
 - `EcoLib.Restoration.P2CarbonContinuity`: Re-certifying the Carbon Continuity Threshold: A Lean Proof of the Two-Pool Regenerative Coupling Condition under a Pinned Toolchain. 3 theorems; source jdhart81/viridis-research 2026-10-29_P2.
 - `EcoLib.Restoration.P2Restoration`: Re-certifying the Viridis OS Decision Kernels: A Lean Proof of the Restoration Critical-Nucleus Core. 6 theorems; source jdhart81/viridis-research 2026-10-31_P2.
@@ -268,4 +269,4 @@ Proofs were produced with AI assistance (Aristotle by Harmonic, OpenAI Codex, An
 
 Apache-2.0 (see `LICENSE` and `NOTICE`). Cite with `CITATION.cff`.
 
-_Updated 2026-12-11 by the viridis-engine `ecolib` workflow._
+_Updated 2026-12-12 by the viridis-engine `ecolib` workflow._
