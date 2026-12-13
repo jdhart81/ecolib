@@ -18,6 +18,8 @@ MIT License (Copyright (c) Justin D. Hart), whose notice is reproduced below:
   EcoLib.Foundations.P11WaterBalance
   EcoLib.Foundations.P1BitQuad
   EcoLib.Foundations.P1Bridge
+  EcoLib.Foundations.P29LikeForLikeCover
+  EcoLib.Foundations.P29StandingRatchet
   EcoLib.Foundations.P2Tempo
   EcoLib.Foundations.P3CascadedRecovery
   EcoLib.Foundations.P3CyclicSymbiosis

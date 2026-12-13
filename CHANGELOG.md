@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.21.0 (2026-12-13)
+
+Added 2 modules (28 theorems):
+
+- `EcoLib.Foundations.P29LikeForLikeCover` (2026-12-12_P29a49020690968)
+- `EcoLib.Foundations.P29StandingRatchet` (2026-12-12_P29a49020653945)
+
 ## 0.20.0 (2026-12-12)
 
 Added 1 module (3 theorems):

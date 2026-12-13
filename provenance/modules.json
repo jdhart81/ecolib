@@ -2303,6 +2303,78 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.21.0",
+   "certification": {
+    "evidence": "runs/2026-12-12_P29a49020690968/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P29.LikeForLikeCover"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P29/LikeForLikeCover.lean",
+     "sha256": "317d16f099d59ab318702fe9ea87caafe2203f4a4140fad28cade375e1193178"
+    },
+    {
+     "file": "runs/2026-12-12_P29a49020690968/proofs/P29.LikeForLikeCover.lean",
+     "sha256": "9a3e4fd509b943a2690d65a8769340a256e03f6ffb083b012ccace445fd048fe"
+    }
+   ],
+   "fingerprint": "17d546636cda688c58b54611ff936b764a19c7c4df14118c30f67b53fede84f4",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P29LikeForLikeCover",
+   "public_since": "2026-12-12",
+   "rid": "record:P29.LikeForLikeCover",
+   "schema": "ecolib-module/1",
+   "sha256": "0b588beed089822f5c47c7161c974b88600ed537cf2c6e0da589f73961fd7aee",
+   "source_commit": "e1e15d3fa13540cc4f136123a0f5538f8133a8af",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-12_P29a49020690968",
+   "theorems": 11,
+   "title": "The Standing Ledger: Like-for-Like Cover and Double Entry, with a Lean Proof under the Pinned Toolchain",
+   "wrapped_in": ""
+  },
+  {
+   "added_in": "0.21.0",
+   "certification": {
+    "evidence": "runs/2026-12-12_P29a49020653945/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P29.StandingRatchet"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P29/StandingRatchet.lean",
+     "sha256": "22fa411f3e75fc1118704cbbbbb6e65f6b54a016617cff300bff652e983a7c5b"
+    },
+    {
+     "file": "runs/2026-12-12_P29a49020653945/proofs/P29.StandingRatchet.lean",
+     "sha256": "4d659c54901ae69c0c387653d6c14ab22e2ab8ac33ecba5130b46d3b73af9be4"
+    }
+   ],
+   "fingerprint": "27861174127fa31cac98af07bf35d4215ce92d1df701a0bcc16d207bdd3a4a60",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P29StandingRatchet",
+   "public_since": "2026-12-12",
+   "rid": "record:P29.StandingRatchet",
+   "schema": "ecolib-module/1",
+   "sha256": "b9c0da3be0ec8205d6577e7729f0d9bcd541c92962826f848f44abaf4a2b8b0b",
+   "source_commit": "e1e15d3fa13540cc4f136123a0f5538f8133a8af",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-12_P29a49020653945",
+   "theorems": 17,
+   "title": "The Standing Ledger: A Lean Proof of the Persistence Ratchet",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.11.0",
    "certification": {
     "evidence": "runs/2026-11-21_P2/certification.json",
@@ -4938,6 +5010,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-12",
- "version": "0.20.0"
+ "updated": "2026-12-13",
+ "version": "0.21.0"
 }

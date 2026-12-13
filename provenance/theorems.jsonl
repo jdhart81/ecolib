@@ -1492,6 +1492,55 @@
 {"axioms": ["Quot.sound", "propext"], "module": "EcoLib.Foundations.P1Bridge", "name": "ViridisStatements.P1.Bridge.ring.eq_1", "schema": "ecolib-theorem/1", "stated": false}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P1Bridge", "name": "ViridisStatements.P1.Bridge.vEdges.eq_1", "schema": "ecolib-theorem/1", "stated": false}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P1Bridge", "name": "ViridisStatements.P1.Bridge.vertices.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Acct.mk.inj", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": ["propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Acct.mk.injEq", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Acct.mk.sizeOf_spec", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": ["propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Proof.attempt_cover", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Proof.attempt_double_entry", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Proof.attempt_static", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Proof.double_entry", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Quot.sound", "propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Proof.irreversible", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Quot.sound", "propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Proof.like_for_like", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Proof.main", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Quot.sound", "propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Proof.no_overcover", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Quot.sound", "propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Proof.no_overspend", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Quot.sound", "propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Proof.pair_conservation", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Proof.sum_upd", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": [], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.applyCover.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.assignable.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.openOb.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.sumCover.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.sumOut.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.upd.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Node.mk.inj", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": ["propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Node.mk.injEq", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Node.mk.sizeOf_spec", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.listMin_le_of_mem", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.main", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.part1", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.part2", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.part3", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.part4", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.part5", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.run_aux", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.step_backed", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.step_ceiling", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.step_h", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.step_ok", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.step_w", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.step_w_mono", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.step_win", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.step_x", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.Proof.winMin_le_x", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.effReading.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.effReading.eq_2", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.effReading.eq_3", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.init.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.listMin.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.listMin.eq_2", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.listMin.eq_3", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.listMin.eq_def", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29StandingRatchet", "name": "ViridisStatements.P29.StandingRatchet.run.eq_1", "schema": "ecolib-theorem/1", "stated": false}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P2Tempo", "name": "ViridisStatements.P2.Tempo.Proof.core", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P2Tempo", "name": "ViridisStatements.P2.Tempo.Proof.floor_sq", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P2Tempo", "name": "ViridisStatements.P2.Tempo.Proof.gap", "schema": "ecolib-theorem/1", "stated": true}
