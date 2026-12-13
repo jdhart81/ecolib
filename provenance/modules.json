@@ -2854,6 +2854,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.22.0",
+   "certification": {
+    "evidence": "runs/2026-12-13_P2/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P2.DecisionInformationCapacity"
+   },
+   "deps": [],
+   "domain": "IntelligenceBound",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P2/DecisionInformationCapacity.lean",
+     "sha256": "6cacf42553cfce79999becc6a7a15f64ef9171da65aada4a5385f7e18336e377"
+    },
+    {
+     "file": "runs/2026-12-13_P2/proofs/P2.DecisionInformationCapacity.lean",
+     "sha256": "b0f104a35e4db33a4f8be56f2375d4c498ea8d63613577f529004f99e3ff16d4"
+    }
+   ],
+   "fingerprint": "ca55d767ebffc0419b5d8b2eab7eff58683853072acd7503df80abab88dde8b0",
+   "intelligence_bound_conjecture": true,
+   "kind": "record",
+   "module": "EcoLib.IntelligenceBound.P2DecisionInformationCapacity",
+   "public_since": "2026-12-13",
+   "rid": "record:P2.DecisionInformationCapacity",
+   "schema": "ecolib-module/1",
+   "sha256": "3ccb52a14c094ae958035b36dc4715a8253660dd5d4c8925127fbe987a05fec4",
+   "source_commit": "352b18c47771c354bb4a48375c091816c86eaafb",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-13_P2",
+   "theorems": 11,
+   "title": "Re-certifying the Live Viridis OS Decision Kernels: A Lean Proof of the Conditional Intelligence Bound behind the Decision-Information Capacity Kernel",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.10.0",
    "certification": {
     "evidence": "runs/2026-11-19_P5/certification.json",
@@ -5011,5 +5047,5 @@
  ],
  "schema": "ecolib-module/1",
  "updated": "2026-12-13",
- "version": "0.21.0"
+ "version": "0.22.0"
 }

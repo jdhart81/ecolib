@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.0 (2026-12-13)
+
+Added 1 module (11 theorems):
+
+- `EcoLib.IntelligenceBound.P2DecisionInformationCapacity` (2026-12-13_P2)
+
 ## 0.21.0 (2026-12-13)
 
 Added 2 modules (28 theorems):
