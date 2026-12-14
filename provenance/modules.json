@@ -2231,6 +2231,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.24.0",
+   "certification": {
+    "evidence": "runs/2026-12-14_P13/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P13.CommonsDilemma"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P13/CommonsDilemma.lean",
+     "sha256": "b699668e53a073a85f38ea98377ae89a8e4314839731931f27c76d7e21fbad9a"
+    },
+    {
+     "file": "runs/2026-12-14_P13/proofs/P13.CommonsDilemma.lean",
+     "sha256": "f8b87a0b6cbcef9cb9d889116d9ea36092109170b99fd3f29e4c3755b75d33d3"
+    }
+   ],
+   "fingerprint": "2dcf28ad69c8aecfc0f822fd7a75c6c470305588a8dfba6e0721bd8a14df90d8",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P13CommonsDilemma",
+   "public_since": "2026-12-14",
+   "rid": "record:P13.CommonsDilemma",
+   "schema": "ecolib-module/1",
+   "sha256": "cf3dd82cae87d37022858ab2b3c145703268a85af596cc084da35a49b775d8cc",
+   "source_commit": "98247b7365abb5f5de45545617ee124da4fa3e9e",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-14_P13",
+   "theorems": 4,
+   "title": "Commons and Fair Shares: A Lean Proof of the Linear Public-Goods Dilemma",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.1.0",
    "certification": {
     "evidence": "runs/2026-10-28_P1/certification.json",
@@ -5083,5 +5119,5 @@
  ],
  "schema": "ecolib-module/1",
  "updated": "2026-12-14",
- "version": "0.23.0"
+ "version": "0.24.0"
 }

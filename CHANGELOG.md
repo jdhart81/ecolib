@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.24.0 (2026-12-14)
+
+Added 1 module (4 theorems):
+
+- `EcoLib.Foundations.P13CommonsDilemma` (2026-12-14_P13)
+
 ## 0.23.0 (2026-12-14)
 
 Added 1 module (10 theorems):
