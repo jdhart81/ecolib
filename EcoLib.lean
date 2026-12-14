@@ -70,6 +70,7 @@ import EcoLib.Foundations.P10InventoryPartition
 import EcoLib.Foundations.P11WaterBalance
 import EcoLib.Foundations.P1BitQuad
 import EcoLib.Foundations.P1Bridge
+import EcoLib.Foundations.P29KindSeparatedCover
 import EcoLib.Foundations.P29LikeForLikeCover
 import EcoLib.Foundations.P29StandingRatchet
 import EcoLib.Foundations.P2Tempo

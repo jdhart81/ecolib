@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.23.0 (2026-12-14)
+
+Added 1 module (10 theorems):
+
+- `EcoLib.Foundations.P29KindSeparatedCover` (2026-12-13_P29a49127917069)
+
 ## 0.22.0 (2026-12-13)
 
 Added 1 module (11 theorems):

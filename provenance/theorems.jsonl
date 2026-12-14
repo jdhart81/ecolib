@@ -1492,6 +1492,23 @@
 {"axioms": ["Quot.sound", "propext"], "module": "EcoLib.Foundations.P1Bridge", "name": "ViridisStatements.P1.Bridge.ring.eq_1", "schema": "ecolib-theorem/1", "stated": false}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P1Bridge", "name": "ViridisStatements.P1.Bridge.vEdges.eq_1", "schema": "ecolib-theorem/1", "stated": false}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P1Bridge", "name": "ViridisStatements.P1.Bridge.vertices.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Acct.mk.inj", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": ["propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Acct.mk.injEq", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Acct.mk.sizeOf_spec", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": ["propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Proof.attempt_cover", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Proof.attempt_double_entry", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Proof.attempt_static", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Proof.double_entry", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Quot.sound", "propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Proof.eco_isolated", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": [], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Proof.econ_refused", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Proof.kind_fixed", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Proof.main", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Quot.sound", "propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Proof.pair_conservation", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Proof.sum_upd", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": [], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.applyCover.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.sumCover.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.sumOut.eq_1", "schema": "ecolib-theorem/1", "stated": false}
+{"axioms": [], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.upd.eq_1", "schema": "ecolib-theorem/1", "stated": false}
 {"axioms": [], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Acct.mk.inj", "schema": "ecolib-theorem/1", "stated": false}
 {"axioms": ["propext"], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Acct.mk.injEq", "schema": "ecolib-theorem/1", "stated": false}
 {"axioms": [], "module": "EcoLib.Foundations.P29LikeForLikeCover", "name": "ViridisStatements.P29.LikeForLikeCover.Acct.mk.sizeOf_spec", "schema": "ecolib-theorem/1", "stated": false}

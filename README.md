@@ -2,7 +2,7 @@
 
 **Part of [Viridis Conservation](https://viridisconservation.com).** Read the research findings at [viridisconservation.com/findings](https://viridisconservation.com/findings).
 
-EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.22.0 holds 157 modules and 1995 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
+EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.23.0 holds 158 modules and 2005 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
 
 The [Eco-Lean Bench](https://huggingface.co/datasets/viridis-research/eco-lean-bench) is the companion AI benchmark (the same kind of results with the proofs removed). EcoLib is the library you import: the proofs themselves.
 
@@ -14,7 +14,7 @@ In your `lakefile.toml`:
 [[require]]
 name = "ecolib"
 git = "https://github.com/jdhart81/ecolib"
-rev = "v0.22.0"
+rev = "v0.23.0"
 ```
 
 Then `import EcoLib` for everything, or one module, for example `import EcoLib.Alignment.CertificationComplexity`. EcoLib pins Lean `v4.28.0` and Mathlib `8f9d9cff6bd7`; run `lake exe cache get` before building.
@@ -55,7 +55,7 @@ The Intelligence Bound (dI/dt <= P*D/(k_B T ln 2)) is a conjecture. Theorems her
 | Alignment, verification and safety of decision systems (`EcoLib.Alignment`) | 16 | 444 |
 | Ecosystem services, mutualism and Gaian systems (`EcoLib.Ecosystems`) | 18 | 143 |
 | Thermodynamic speed limits and dissipation (`EcoLib.Thermodynamics`) | 14 | 123 |
-| Combinatorial and analytic foundations (`EcoLib.Foundations`) | 19 | 234 |
+| Combinatorial and analytic foundations (`EcoLib.Foundations`) | 20 | 244 |
 
 ### The Intelligence Bound and information-rate limits (conjecture-conditional)
 
@@ -234,6 +234,7 @@ The Intelligence Bound (dI/dt <= P*D/(k_B T ln 2)) is a conjecture. Theorems her
 - `EcoLib.Foundations.P11WaterBalance`: A Lean proof of the telescoping catchment water balance and its runoff bound. 4 theorems; source jdhart81/viridis-research 2026-12-11_P11.
 - `EcoLib.Foundations.P1BitQuad`: The 8-connected bit-quad Euler formula for finite rasters: a Lean proof by vertex double counting. 7 theorems; source jdhart81/viridis-research 2026-10-28_P1.
 - `EcoLib.Foundations.P1Bridge`: A machine-checked raster bridge for Trees Cannot Cut: enclosed 4-components equal C8 minus the Euler characteristic on every finite raster. 115 theorems; source jdhart81/viridis-research 2026-11-10_P1.
+- `EcoLib.Foundations.P29KindSeparatedCover`: The Standing Ledger: Ratchet, Like-for-Like Cover, Redundancy Bounds, and Kind-Separated Cover. 10 theorems; source jdhart81/viridis-research 2026-12-13_P29a49127917069.
 - `EcoLib.Foundations.P29LikeForLikeCover`: The Standing Ledger: Like-for-Like Cover and Double Entry, with a Lean Proof under the Pinned Toolchain. 11 theorems; source jdhart81/viridis-research 2026-12-12_P29a49020690968.
 - `EcoLib.Foundations.P29StandingRatchet`: The Standing Ledger: A Lean Proof of the Persistence Ratchet. 17 theorems; source jdhart81/viridis-research 2026-12-12_P29a49020653945.
 - `EcoLib.Foundations.P2Tempo`: Re-certifying the Tempo Cadence Kernel of Viridis OS: A Lean Proof of its Six-Part Cost-Model Core. 7 theorems; source jdhart81/viridis-research 2026-11-21_P2.
@@ -272,4 +273,4 @@ Proofs were produced with AI assistance (Aristotle by Harmonic, OpenAI Codex, An
 
 Apache-2.0 (see `LICENSE` and `NOTICE`). Cite with `CITATION.cff`.
 
-_Updated 2026-12-13 by the viridis-engine `ecolib` workflow._
+_Updated 2026-12-14 by the viridis-engine `ecolib` workflow._

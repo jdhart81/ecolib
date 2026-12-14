@@ -2303,6 +2303,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.23.0",
+   "certification": {
+    "evidence": "runs/2026-12-13_P29a49127917069/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P29.KindSeparatedCover"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P29/KindSeparatedCover.lean",
+     "sha256": "2dff91bf019c1ad8d596a21ea23049571fcb37b5dc03e2ce62551e85ff733082"
+    },
+    {
+     "file": "runs/2026-12-13_P29a49127917069/proofs/P29.KindSeparatedCover.lean",
+     "sha256": "0b0605d9e2af22e3de3bd2d959d8cd6e7d1bbc4414a93db95a5ecf8ed5f5f0b4"
+    }
+   ],
+   "fingerprint": "b7d07cb50fc4dc006ee309675f933b73b7be1bb506af629ec685d7e105d08d06",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P29KindSeparatedCover",
+   "public_since": "2026-12-13",
+   "rid": "record:P29.KindSeparatedCover",
+   "schema": "ecolib-module/1",
+   "sha256": "3608afc7ea9b96e200f5d9e1b3daafcac0bed325c16114ccb2a7237475c9fe34",
+   "source_commit": "167949be3614e58b7b6e9dc2829223b9fd53015e",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-13_P29a49127917069",
+   "theorems": 10,
+   "title": "The Standing Ledger: Ratchet, Like-for-Like Cover, Redundancy Bounds, and Kind-Separated Cover",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.21.0",
    "certification": {
     "evidence": "runs/2026-12-12_P29a49020690968/certification.json",
@@ -5046,6 +5082,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-13",
- "version": "0.22.0"
+ "updated": "2026-12-14",
+ "version": "0.23.0"
 }
