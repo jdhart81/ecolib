@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.25.0 (2026-12-15)
+
+Added 1 module (3 theorems):
+
+- `EcoLib.Foundations.P27BitBudget` (2026-12-15_P27)
+
 ## 0.24.0 (2026-12-14)
 
 Added 1 module (4 theorems):

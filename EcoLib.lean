@@ -71,6 +71,7 @@ import EcoLib.Foundations.P11WaterBalance
 import EcoLib.Foundations.P13CommonsDilemma
 import EcoLib.Foundations.P1BitQuad
 import EcoLib.Foundations.P1Bridge
+import EcoLib.Foundations.P27BitBudget
 import EcoLib.Foundations.P29KindSeparatedCover
 import EcoLib.Foundations.P29LikeForLikeCover
 import EcoLib.Foundations.P29StandingRatchet

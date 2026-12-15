@@ -2339,6 +2339,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.25.0",
+   "certification": {
+    "evidence": "runs/2026-12-15_P27/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P27.BitBudget"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P27/BitBudget.lean",
+     "sha256": "1573000790b8f535bc36eaa280d9fce5d5ada57f7c402c2c9e128f8fb9e3952e"
+    },
+    {
+     "file": "runs/2026-12-15_P27/proofs/P27.BitBudget.lean",
+     "sha256": "1a73cf8d831e2f69f7f9781b9c99277b9244f7137160aebba88601faff224212"
+    }
+   ],
+   "fingerprint": "2516b2e7a0e09e6272dfa3e0eca3b14b9c5be35b9e1687e7b24f9dff55550c53",
+   "intelligence_bound_conjecture": true,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P27BitBudget",
+   "public_since": "2026-12-15",
+   "rid": "record:P27.BitBudget",
+   "schema": "ecolib-module/1",
+   "sha256": "352ec1a09e5074f872582be29bca8a2cf95597d0167dd2019a95cda3dfb44ae8",
+   "source_commit": "ff1af057224b3437cf08ff5413b2c0b43315bdbe",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-15_P27",
+   "theorems": 3,
+   "title": "The Compute-Regeneration Ledger, II: A Lean Proof of the Bit Budget Implied by an Energy Floor",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.23.0",
    "certification": {
     "evidence": "runs/2026-12-13_P29a49127917069/certification.json",
@@ -5118,6 +5154,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-14",
- "version": "0.24.0"
+ "updated": "2026-12-15",
+ "version": "0.25.0"
 }
