@@ -2735,6 +2735,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.26.0",
+   "certification": {
+    "evidence": "runs/2026-12-16_P7/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P7.SpeciesArea"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P7/SpeciesArea.lean",
+     "sha256": "44799264a48c075dddf84a4bbbffef00af85cfda5afdcdb5dce7c3225b3090f8"
+    },
+    {
+     "file": "runs/2026-12-16_P7/proofs/P7.SpeciesArea.lean",
+     "sha256": "c5f5665007025b5cfac329cda58acdd5fe02411cf0886087915fc16264b0f109"
+    }
+   ],
+   "fingerprint": "253f569badcee9a64d2d39c75c659933a6a839ed33382a8cb0897a00eea299fd",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P7SpeciesArea",
+   "public_since": "2026-12-16",
+   "rid": "record:P7.SpeciesArea",
+   "schema": "ecolib-module/1",
+   "sha256": "f2bbbf6b541718ffdc79bd77be32d7a6405a38d6780849d1317d2952fc06e252",
+   "source_commit": "634d45b29e6f12242259b5de57744600183174e8",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-16_P7",
+   "theorems": 5,
+   "title": "Persistence thresholds under habitat loss: Lean proofs of the Levins extinction threshold and of power-law species-area bounds",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.18.0",
    "certification": {
     "evidence": "runs/2026-12-10_P8/certification.json",
@@ -5154,6 +5190,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-15",
- "version": "0.25.0"
+ "updated": "2026-12-16",
+ "version": "0.26.0"
 }

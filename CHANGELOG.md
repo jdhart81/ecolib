@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.26.0 (2026-12-16)
+
+Added 1 module (5 theorems):
+
+- `EcoLib.Foundations.P7SpeciesArea` (2026-12-16_P7)
+
 ## 0.25.0 (2026-12-15)
 
 Added 1 module (3 theorems):

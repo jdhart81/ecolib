@@ -30,6 +30,7 @@ MIT License (Copyright (c) Justin D. Hart), whose notice is reproduced below:
   EcoLib.Foundations.P3RecoveryWorkFloor
   EcoLib.Foundations.P6SerialParallel
   EcoLib.Foundations.P7HabitatThreshold
+  EcoLib.Foundations.P7SpeciesArea
   EcoLib.Foundations.P8LandEquivalentRatio
   EcoLib.Foundations.P9SoilTurnover
   EcoLib.IntelligenceBound.P2DecisionInformationCapacity
