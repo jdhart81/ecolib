@@ -2159,6 +2159,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.27.0",
+   "certification": {
+    "evidence": "runs/2026-12-17_P10/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P10.FactorInterval"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P10/FactorInterval.lean",
+     "sha256": "d09edc1507879127f5a35f359dc1c146995bbe50a884336ae33996b22b26c9a5"
+    },
+    {
+     "file": "runs/2026-12-17_P10/proofs/P10.FactorInterval.lean",
+     "sha256": "fbfd24b39587edbdeeaa7b97e4858262a8e86c18a3f789eec1291ba9000bb99f"
+    }
+   ],
+   "fingerprint": "2aee54ff87f913c683860ee06c7aaf62ce6ad026e803783a5d0111928a1f89f3",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P10FactorInterval",
+   "public_since": "2026-12-17",
+   "rid": "record:P10.FactorInterval",
+   "schema": "ecolib-module/1",
+   "sha256": "cc08f09f565c4e733bd2f824ec4ff6b62e02e1ae28c774846310019d663312d6",
+   "source_commit": "27e561477b7a14bffe7b500a575b22ff55cdef7f",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-17_P10",
+   "theorems": 3,
+   "title": "Inventory Arithmetic for Greenhouse-Gas Ledgers: Lean Proofs of the Accounting Identity and of the Worst-Case Interval under Bounded Emission Factors",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.16.0",
    "certification": {
     "evidence": "runs/2026-12-08_P10/certification.json",
@@ -5190,6 +5226,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-16",
- "version": "0.26.0"
+ "updated": "2026-12-17",
+ "version": "0.27.0"
 }

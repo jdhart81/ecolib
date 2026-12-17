@@ -2,7 +2,7 @@
 
 **Part of [Viridis Conservation](https://viridisconservation.com).** Read the research findings at [viridisconservation.com/findings](https://viridisconservation.com/findings).
 
-EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.26.0 holds 161 modules and 2017 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
+EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.27.0 holds 162 modules and 2020 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
 
 The [Eco-Lean Bench](https://huggingface.co/datasets/viridis-research/eco-lean-bench) is the companion AI benchmark (the same kind of results with the proofs removed). EcoLib is the library you import: the proofs themselves.
 
@@ -14,7 +14,7 @@ In your `lakefile.toml`:
 [[require]]
 name = "ecolib"
 git = "https://github.com/jdhart81/ecolib"
-rev = "v0.26.0"
+rev = "v0.27.0"
 ```
 
 Then `import EcoLib` for everything, or one module, for example `import EcoLib.Alignment.CertificationComplexity`. EcoLib pins Lean `v4.28.0` and Mathlib `8f9d9cff6bd7`; run `lake exe cache get` before building.
@@ -55,7 +55,7 @@ The Intelligence Bound (dI/dt <= P*D/(k_B T ln 2)) is a conjecture. Theorems her
 | Alignment, verification and safety of decision systems (`EcoLib.Alignment`) | 16 | 444 |
 | Ecosystem services, mutualism and Gaian systems (`EcoLib.Ecosystems`) | 18 | 143 |
 | Thermodynamic speed limits and dissipation (`EcoLib.Thermodynamics`) | 14 | 123 |
-| Combinatorial and analytic foundations (`EcoLib.Foundations`) | 23 | 256 |
+| Combinatorial and analytic foundations (`EcoLib.Foundations`) | 24 | 259 |
 
 ### The Intelligence Bound and information-rate limits (conjecture-conditional)
 
@@ -230,6 +230,7 @@ The Intelligence Bound (dI/dt <= P*D/(k_B T ln 2)) is a conjecture. Theorems her
 - `EcoLib.Foundations.KZSLTReprove`. 10 theorems; source jdhart81/viridis-canon series/KZSLTReprove.lean.
 - `EcoLib.Foundations.MIST`. 5 theorems; source jdhart81/viridis-canon series/MIST.lean.
 - `EcoLib.Foundations.MissionFeasibility` (conjecture-conditional). 5 theorems; source jdhart81/viridis-canon Bridge_MissionFeasibility.lean.
+- `EcoLib.Foundations.P10FactorInterval`: Inventory Arithmetic for Greenhouse-Gas Ledgers: Lean Proofs of the Accounting Identity and of the Worst-Case Interval under Bounded Emission Factors. 3 theorems; source jdhart81/viridis-research 2026-12-17_P10.
 - `EcoLib.Foundations.P10InventoryPartition`: Inventory Arithmetic for Greenhouse-Gas Ledgers: A Lean Proof of the Scope Partition, Additivity, Monotonicity and Unit Scaling. 6 theorems; source jdhart81/viridis-research 2026-12-08_P10.
 - `EcoLib.Foundations.P11WaterBalance`: A Lean proof of the telescoping catchment water balance and its runoff bound. 4 theorems; source jdhart81/viridis-research 2026-12-11_P11.
 - `EcoLib.Foundations.P13CommonsDilemma`: Commons and Fair Shares: A Lean Proof of the Linear Public-Goods Dilemma. 4 theorems; source jdhart81/viridis-research 2026-12-14_P13.
@@ -276,4 +277,4 @@ Proofs were produced with AI assistance (Aristotle by Harmonic, OpenAI Codex, An
 
 Apache-2.0 (see `LICENSE` and `NOTICE`). Cite with `CITATION.cff`.
 
-_Updated 2026-12-16 by the viridis-engine `ecolib` workflow._
+_Updated 2026-12-17 by the viridis-engine `ecolib` workflow._

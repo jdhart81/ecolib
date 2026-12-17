@@ -66,6 +66,7 @@ import EcoLib.Ecosystems.VerificationPhaseTransition
 import EcoLib.Foundations.KZSLTReprove
 import EcoLib.Foundations.MIST
 import EcoLib.Foundations.MissionFeasibility
+import EcoLib.Foundations.P10FactorInterval
 import EcoLib.Foundations.P10InventoryPartition
 import EcoLib.Foundations.P11WaterBalance
 import EcoLib.Foundations.P13CommonsDilemma

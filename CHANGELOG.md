@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.27.0 (2026-12-17)
+
+Added 1 module (3 theorems):
+
+- `EcoLib.Foundations.P10FactorInterval` (2026-12-17_P10)
+
 ## 0.26.0 (2026-12-16)
 
 Added 1 module (5 theorems):
