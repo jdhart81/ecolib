@@ -85,6 +85,7 @@ import EcoLib.Foundations.P6SerialParallel
 import EcoLib.Foundations.P7HabitatThreshold
 import EcoLib.Foundations.P7SpeciesArea
 import EcoLib.Foundations.P8LandEquivalentRatio
+import EcoLib.Foundations.P9EquivalentSoilMass
 import EcoLib.Foundations.P9SoilTurnover
 import EcoLib.Foundations.TCT
 import EcoLib.IntelligenceBound.Core

@@ -2843,6 +2843,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.28.0",
+   "certification": {
+    "evidence": "runs/2026-12-18_P9/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P9.EquivalentSoilMass"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P9/EquivalentSoilMass.lean",
+     "sha256": "ab8bcc32bfd755f8c33b907a8892191f2213994523c305f9c45ad20de366fa58"
+    },
+    {
+     "file": "runs/2026-12-18_P9/proofs/P9.EquivalentSoilMass.lean",
+     "sha256": "82ccf61c017a5d6fd34c72077ce6647a854cb8088eea2cae077a97ce51c87d8c"
+    }
+   ],
+   "fingerprint": "fa77ad9b0a5aa86c32b84eb1294d9e9542ccb5839a751202643fdef01e643c5a",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P9EquivalentSoilMass",
+   "public_since": "2026-12-18",
+   "rid": "record:P9.EquivalentSoilMass",
+   "schema": "ecolib-module/1",
+   "sha256": "a4da2ca28afb8b37a0d71d0a4dd3a005690ba3c8fbc4d8d718b558c95eee31f7",
+   "source_commit": "fff89cb65730ef86cc537c5f72bc419fa29ec62d",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-18_P9",
+   "theorems": 2,
+   "title": "Soil Carbon Accounting in Lean: One-Pool Turnover and the Fixed-Depth Overstatement under Compaction",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.17.0",
    "certification": {
     "evidence": "runs/2026-12-09_P9/certification.json",
@@ -5226,6 +5262,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-17",
- "version": "0.27.0"
+ "updated": "2026-12-19",
+ "version": "0.28.0"
 }

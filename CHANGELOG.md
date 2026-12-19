@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.28.0 (2026-12-19)
+
+Added 1 module (2 theorems):
+
+- `EcoLib.Foundations.P9EquivalentSoilMass` (2026-12-18_P9)
+
 ## 0.27.0 (2026-12-17)
 
 Added 1 module (3 theorems):

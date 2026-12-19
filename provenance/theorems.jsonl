@@ -1636,6 +1636,8 @@
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P8LandEquivalentRatio", "name": "ViridisStatements.P8.LandEquivalentRatio.Proof.least_matching", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P8LandEquivalentRatio", "name": "ViridisStatements.P8.LandEquivalentRatio.Proof.main", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P8LandEquivalentRatio", "name": "ViridisStatements.P8.LandEquivalentRatio.Proof.mosaic_null", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P9EquivalentSoilMass", "name": "ViridisStatements.P9.EquivalentSoilMass.Proof.main", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P9EquivalentSoilMass", "name": "ViridisStatements.P9.EquivalentSoilMass.Proof.overstatement_eq", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P9SoilTurnover", "name": "ViridisStatements.P9.SoilTurnover.Proof.main", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P9SoilTurnover", "name": "ViridisStatements.P9.SoilTurnover.Proof.step_gap", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P9SoilTurnover", "name": "ViridisStatements.P9.SoilTurnover.Proof.stock_gap", "schema": "ecolib-theorem/1", "stated": true}

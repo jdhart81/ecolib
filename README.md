@@ -2,7 +2,7 @@
 
 **Part of [Viridis Conservation](https://viridisconservation.com).** Read the research findings at [viridisconservation.com/findings](https://viridisconservation.com/findings).
 
-EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.27.0 holds 162 modules and 2020 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
+EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.28.0 holds 163 modules and 2022 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
 
 The [Eco-Lean Bench](https://huggingface.co/datasets/viridis-research/eco-lean-bench) is the companion AI benchmark (the same kind of results with the proofs removed). EcoLib is the library you import: the proofs themselves.
 
@@ -14,7 +14,7 @@ In your `lakefile.toml`:
 [[require]]
 name = "ecolib"
 git = "https://github.com/jdhart81/ecolib"
-rev = "v0.27.0"
+rev = "v0.28.0"
 ```
 
 Then `import EcoLib` for everything, or one module, for example `import EcoLib.Alignment.CertificationComplexity`. EcoLib pins Lean `v4.28.0` and Mathlib `8f9d9cff6bd7`; run `lake exe cache get` before building.
@@ -55,7 +55,7 @@ The Intelligence Bound (dI/dt <= P*D/(k_B T ln 2)) is a conjecture. Theorems her
 | Alignment, verification and safety of decision systems (`EcoLib.Alignment`) | 16 | 444 |
 | Ecosystem services, mutualism and Gaian systems (`EcoLib.Ecosystems`) | 18 | 143 |
 | Thermodynamic speed limits and dissipation (`EcoLib.Thermodynamics`) | 14 | 123 |
-| Combinatorial and analytic foundations (`EcoLib.Foundations`) | 24 | 259 |
+| Combinatorial and analytic foundations (`EcoLib.Foundations`) | 25 | 261 |
 
 ### The Intelligence Bound and information-rate limits (conjecture-conditional)
 
@@ -249,6 +249,7 @@ The Intelligence Bound (dI/dt <= P*D/(k_B T ln 2)) is a conjecture. Theorems her
 - `EcoLib.Foundations.P7HabitatThreshold`: The Levins extinction threshold under habitat loss: a Lean proof of the sign of the growth term. 4 theorems; source jdhart81/viridis-research 2026-11-28_P7.
 - `EcoLib.Foundations.P7SpeciesArea`: Persistence thresholds under habitat loss: Lean proofs of the Levins extinction threshold and of power-law species-area bounds. 5 theorems; source jdhart81/viridis-research 2026-12-16_P7.
 - `EcoLib.Foundations.P8LandEquivalentRatio`: The land equivalent ratio is the least matching sole-crop area: a Lean proof, with the shared light budget as the next target. 6 theorems; source jdhart81/viridis-research 2026-12-10_P8.
+- `EcoLib.Foundations.P9EquivalentSoilMass`: Soil Carbon Accounting in Lean: One-Pool Turnover and the Fixed-Depth Overstatement under Compaction. 2 theorems; source jdhart81/viridis-research 2026-12-18_P9.
 - `EcoLib.Foundations.P9SoilTurnover`: One-Pool Soil Carbon Turnover in Lean: Steady State, Geometric Approach and Sensitivity. 3 theorems; source jdhart81/viridis-research 2026-12-09_P9.
 - `EcoLib.Foundations.TCT`. 4 theorems; source jdhart81/viridis-canon series/TCT.lean.
 
@@ -277,4 +278,4 @@ Proofs were produced with AI assistance (Aristotle by Harmonic, OpenAI Codex, An
 
 Apache-2.0 (see `LICENSE` and `NOTICE`). Cite with `CITATION.cff`.
 
-_Updated 2026-12-17 by the viridis-engine `ecolib` workflow._
+_Updated 2026-12-19 by the viridis-engine `ecolib` workflow._
