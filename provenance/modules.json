@@ -2843,6 +2843,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.29.0",
+   "certification": {
+    "evidence": "runs/2026-12-19_P8/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P8.LightBudget"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P8/LightBudget.lean",
+     "sha256": "10b950fa3a1f37911c8c298775e2c5174f54e82f283c6ba2ca1f0d181a0b6b75"
+    },
+    {
+     "file": "runs/2026-12-19_P8/proofs/P8.LightBudget.lean",
+     "sha256": "00bc6e2dd1a77035e088bea68c150b3f65f6852eb441bb7ec9f120a552dd9862"
+    }
+   ],
+   "fingerprint": "06effd3db835e008da16119adfd1245fb73e0312cf4ce578aa9df01cd48fac30",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P8LightBudget",
+   "public_since": "2026-12-19",
+   "rid": "record:P8.LightBudget",
+   "schema": "ecolib-module/1",
+   "sha256": "50ae06dd91f5cf5ef2f7b44ceb0b9d7037e786ac684f47cd7bbc55fd3e23529f",
+   "source_commit": "46f9211e5ebad4c658a0ddb87d1f8734c7f37f84",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-19_P8",
+   "theorems": 8,
+   "title": "Land and light in tree-crop mixtures: Lean proofs of the land equivalent ratio and the two-layer Beer-Lambert light budget",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.28.0",
    "certification": {
     "evidence": "runs/2026-12-18_P9/certification.json",
@@ -5262,6 +5298,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-19",
- "version": "0.28.0"
+ "updated": "2026-12-20",
+ "version": "0.29.0"
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.29.0 (2026-12-20)
+
+Added 1 module (8 theorems):
+
+- `EcoLib.Foundations.P8LightBudget` (2026-12-19_P8)
+
 ## 0.28.0 (2026-12-19)
 
 Added 1 module (2 theorems):
