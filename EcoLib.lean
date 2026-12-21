@@ -68,6 +68,7 @@ import EcoLib.Foundations.MIST
 import EcoLib.Foundations.MissionFeasibility
 import EcoLib.Foundations.P10FactorInterval
 import EcoLib.Foundations.P10InventoryPartition
+import EcoLib.Foundations.P11BudykoFu
 import EcoLib.Foundations.P11WaterBalance
 import EcoLib.Foundations.P13CommonsDilemma
 import EcoLib.Foundations.P1BitQuad

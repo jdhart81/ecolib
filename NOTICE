@@ -16,6 +16,7 @@ MIT License (Copyright (c) Justin D. Hart), whose notice is reproduced below:
   EcoLib.Economics.P2Harmonization
   EcoLib.Foundations.P10FactorInterval
   EcoLib.Foundations.P10InventoryPartition
+  EcoLib.Foundations.P11BudykoFu
   EcoLib.Foundations.P11WaterBalance
   EcoLib.Foundations.P13CommonsDilemma
   EcoLib.Foundations.P1BitQuad

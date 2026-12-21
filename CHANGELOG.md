@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.30.0 (2026-12-21)
+
+Added 1 module (6 theorems):
+
+- `EcoLib.Foundations.P11BudykoFu` (2026-12-20_P11)
+
 ## 0.29.0 (2026-12-20)
 
 Added 1 module (8 theorems):
