@@ -4500,6 +4500,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.31.0",
+   "certification": {
+    "evidence": "runs/2026-12-21_P12/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P12.PoolStoichiometry"
+   },
+   "deps": [],
+   "domain": "Restoration",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P12/PoolStoichiometry.lean",
+     "sha256": "1e0206883300b3eb7e8b452167f764e5f75df0fcf8fdd3fa7acb27d65e5303aa"
+    },
+    {
+     "file": "runs/2026-12-21_P12/proofs/P12.PoolStoichiometry.lean",
+     "sha256": "739b9596d600bf6d238f6a0297ebc9eaa35ee1c85780c9df0e1b0df681940a51"
+    }
+   ],
+   "fingerprint": "8b214f0549f5090729d1c892952081d4794025096270a78ed7418676aacea4ce",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Restoration.P12PoolStoichiometry",
+   "public_since": "2026-12-21",
+   "rid": "record:P12.PoolStoichiometry",
+   "schema": "ecolib-module/1",
+   "sha256": "fc19e7b8a2b6ceaf0df1dcb20cb2b2cc42ddc35bcc3a54a1178fad893987b498",
+   "source_commit": "3432e11470147ffab7a1cfab5eaada2520b846b0",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-21_P12",
+   "theorems": 3,
+   "title": "Carbon, Nitrogen and Pools: Lean Proofs of the Stoichiometric Ceiling and the Pool Bound for a Forest Carbon-Nitrogen Accounting Kernel",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.20.0",
    "certification": {
     "evidence": "runs/2026-12-12_P12/certification.json",
@@ -5334,6 +5370,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-21",
- "version": "0.30.0"
+ "updated": "2026-12-22",
+ "version": "0.31.0"
 }

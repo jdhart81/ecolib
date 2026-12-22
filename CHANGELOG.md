@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.31.0 (2026-12-22)
+
+Added 1 module (3 theorems):
+
+- `EcoLib.Restoration.P12PoolStoichiometry` (2026-12-21_P12)
+
 ## 0.30.0 (2026-12-21)
 
 Added 1 module (6 theorems):
