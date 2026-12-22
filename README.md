@@ -2,7 +2,7 @@
 
 **Part of [Viridis Conservation](https://viridisconservation.com).** Read the research findings at [viridisconservation.com/findings](https://viridisconservation.com/findings).
 
-EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.31.0 holds 166 modules and 2039 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
+EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.32.0 holds 167 modules and 2047 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
 
 The [Eco-Lean Bench](https://huggingface.co/datasets/viridis-research/eco-lean-bench) is the companion AI benchmark (the same kind of results with the proofs removed). EcoLib is the library you import: the proofs themselves.
 
@@ -14,7 +14,7 @@ In your `lakefile.toml`:
 [[require]]
 name = "ecolib"
 git = "https://github.com/jdhart81/ecolib"
-rev = "v0.31.0"
+rev = "v0.32.0"
 ```
 
 Then `import EcoLib` for everything, or one module, for example `import EcoLib.Alignment.CertificationComplexity`. EcoLib pins Lean `v4.28.0` and Mathlib `8f9d9cff6bd7`; run `lake exe cache get` before building.
@@ -52,7 +52,7 @@ The Intelligence Bound (dI/dt <= P*D/(k_B T ln 2)) is a conjecture. Theorems her
 | Thermodynamic economics, prices and allocation (`EcoLib.Economics`) | 12 | 188 |
 | Monitoring, detection and early warning (`EcoLib.Monitoring`) | 6 | 119 |
 | Learning, cognition and attention (`EcoLib.Learning`) | 16 | 165 |
-| Alignment, verification and safety of decision systems (`EcoLib.Alignment`) | 16 | 444 |
+| Alignment, verification and safety of decision systems (`EcoLib.Alignment`) | 17 | 452 |
 | Ecosystem services, mutualism and Gaian systems (`EcoLib.Ecosystems`) | 18 | 143 |
 | Thermodynamic speed limits and dissipation (`EcoLib.Thermodynamics`) | 14 | 123 |
 | Combinatorial and analytic foundations (`EcoLib.Foundations`) | 27 | 275 |
@@ -181,6 +181,7 @@ The Intelligence Bound (dI/dt <= P*D/(k_B T ln 2)) is a conjecture. Theorems her
 - `EcoLib.Alignment.MRAB`: Multi-ring alignment capacity audit (conjecture-conditional). 10 theorems; source jdhart81/viridis-canon MRAB.lean.
 - `EcoLib.Alignment.ManipulationProofWeighting` (conjecture-conditional). 7 theorems; source jdhart81/viridis-canon series/ManipulationProofWeighting.lean.
 - `EcoLib.Alignment.MomentRobustPrecautionaryCapacity`: Moment-robust precautionary capacity certificate. 47 theorems; source jdhart81/viridis-canon Run-127.
+- `EcoLib.Alignment.P2MultiRingAlignment`: Re-certifying the Live Viridis OS Decision Kernels: A Lean Proof of the Multi-Ring Alignment Capacity Core (conjecture-conditional). 8 theorems; source jdhart81/viridis-research 2026-12-22_P2.
 - `EcoLib.Alignment.ReviewChecks`. 19 theorems; source jdhart81/viridis-canon releases/2026-08-08/Robustness_Before_Performance/lean/ReviewChecks.lean.
 - `EcoLib.Alignment.RobustnessKernelV1`. 27 theorems; source jdhart81/viridis-canon releases/2026-08-08/Robustness_Before_Performance/lean/RobustnessKernelV1.lean.
 - `EcoLib.Alignment.SharedChannelCoverageAudit`: Shared-channel coverage audit. 54 theorems; source jdhart81/viridis-canon Run-125.

@@ -319,6 +319,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.32.0",
+   "certification": {
+    "evidence": "runs/2026-12-22_P2/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P2.MultiRingAlignment"
+   },
+   "deps": [],
+   "domain": "Alignment",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P2/MultiRingAlignment.lean",
+     "sha256": "0ab79c574cc5e07fc5e5050c4b772ee33d7b5c1c8df77f7e8b37f287c35e0458"
+    },
+    {
+     "file": "runs/2026-12-22_P2/proofs/P2.MultiRingAlignment.lean",
+     "sha256": "724f2139ca7f729f6572862539d6ff1c19722479531d97ce883f3168f00efaa3"
+    }
+   ],
+   "fingerprint": "bbf6a7555bfa5e90115fdea27b1d0b2bbcbd5b24a8ae0332afb6cff000edd0e6",
+   "intelligence_bound_conjecture": true,
+   "kind": "record",
+   "module": "EcoLib.Alignment.P2MultiRingAlignment",
+   "public_since": "2026-12-22",
+   "rid": "record:P2.MultiRingAlignment",
+   "schema": "ecolib-module/1",
+   "sha256": "8d90283af4aa4b0a1d6547cf1e186ae866aabd4b95015e6c69f324ccba9646e9",
+   "source_commit": "84e79dbbac9b285d6af88c4408d27b157f1ab823",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-22_P2",
+   "theorems": 8,
+   "title": "Re-certifying the Live Viridis OS Decision Kernels: A Lean Proof of the Multi-Ring Alignment Capacity Core",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.1.0",
    "certification": {
     "evidence": "releases/2026-08-08/Robustness_Before_Performance/lean/ReviewChecks.lean",
@@ -5371,5 +5407,5 @@
  ],
  "schema": "ecolib-module/1",
  "updated": "2026-12-22",
- "version": "0.31.0"
+ "version": "0.32.0"
 }

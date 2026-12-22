@@ -8,6 +8,7 @@ import EcoLib.Alignment.ForbiddenProxyInformationCapacity
 import EcoLib.Alignment.MRAB
 import EcoLib.Alignment.ManipulationProofWeighting
 import EcoLib.Alignment.MomentRobustPrecautionaryCapacity
+import EcoLib.Alignment.P2MultiRingAlignment
 import EcoLib.Alignment.ReviewChecks
 import EcoLib.Alignment.RobustnessKernelV1
 import EcoLib.Alignment.SharedChannelCoverageAudit

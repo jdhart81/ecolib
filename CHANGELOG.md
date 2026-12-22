@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.32.0 (2026-12-22)
+
+Added 1 module (8 theorems):
+
+- `EcoLib.Alignment.P2MultiRingAlignment` (2026-12-22_P2)
+
 ## 0.31.0 (2026-12-22)
 
 Added 1 module (3 theorems):
