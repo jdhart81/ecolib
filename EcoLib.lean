@@ -72,6 +72,7 @@ import EcoLib.Foundations.P10InventoryPartition
 import EcoLib.Foundations.P11BudykoFu
 import EcoLib.Foundations.P11WaterBalance
 import EcoLib.Foundations.P13CommonsDilemma
+import EcoLib.Foundations.P13ProportionalShare
 import EcoLib.Foundations.P1BitQuad
 import EcoLib.Foundations.P1Bridge
 import EcoLib.Foundations.P27BitBudget

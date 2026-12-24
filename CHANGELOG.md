@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.33.0 (2026-12-24)
+
+Added 1 module (5 theorems):
+
+- `EcoLib.Foundations.P13ProportionalShare` (2026-12-23_P13)
+
 ## 0.32.0 (2026-12-22)
 
 Added 1 module (8 theorems):

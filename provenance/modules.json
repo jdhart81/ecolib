@@ -2375,6 +2375,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.33.0",
+   "certification": {
+    "evidence": "runs/2026-12-23_P13/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P13.ProportionalShare"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P13/ProportionalShare.lean",
+     "sha256": "1e3b491bbbef9988d2d47dae8be2cbddfebe51aa6240812cc15e8637cead80de"
+    },
+    {
+     "file": "runs/2026-12-23_P13/proofs/P13.ProportionalShare.lean",
+     "sha256": "14d1236188ad80c42792ac2aaf6c71dde6ad8253475dc87c2998fb938eeb75b8"
+    }
+   ],
+   "fingerprint": "5db068b7e4f0e026940eaf0e4fe4ca9d9dabc7a6e09eb8f04dcc1b0042492b48",
+   "intelligence_bound_conjecture": false,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P13ProportionalShare",
+   "public_since": "2026-12-23",
+   "rid": "record:P13.ProportionalShare",
+   "schema": "ecolib-module/1",
+   "sha256": "74d0fe7e690e37442543cc0421d5763dd805502e31070cf9e9e39cd6abb424be",
+   "source_commit": "55cbf2bce68e3f01bdd0656187e51cdf1a73ed13",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-23_P13",
+   "theorems": 5,
+   "title": "Commons and Fair Shares: A Lean Proof that Proportional Sharing Balances the Budget and Leaves No Member Worse Off",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.1.0",
    "certification": {
     "evidence": "runs/2026-10-28_P1/certification.json",
@@ -5406,6 +5442,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-22",
- "version": "0.32.0"
+ "updated": "2026-12-24",
+ "version": "0.33.0"
 }
