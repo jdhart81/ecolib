@@ -159,6 +159,126 @@
    "source_run": ""
   },
   {
+   "fingerprint": "4f736c3f4b26cbf12cbc35c67bf34bbad65403b61ad08ae91db331d55395c3c6",
+   "reason": "imports certificates.\u00abRun-120\u00bb.VERIFICATION_CANDIDATE_V4, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run120.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "97deb23dabf151f8104e06e14f4151167807e8dbaf0bc5a0b38fd1997560c873",
+   "reason": "imports certificates.\u00abRun-121\u00bb.VERIFICATION_CANDIDATE, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run121.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "f66489cc757e0683da28e848ca2b25d3f40d66ded85273415f3b9a47dc4aba7d",
+   "reason": "imports certificates.\u00abRun-122\u00bb.VERIFICATION_CANDIDATE_ATTEMPT_5, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run122.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "187bd6b6775cb715c4ac571e226c32f0c92fa96465e8699af83f4ea3784d9aab",
+   "reason": "imports certificates.\u00abRun-123\u00bb.VERIFICATION_CANDIDATE_ATTEMPT_4, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run123.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "77f220b90dc96229f3f93412c82699e17ebe0c838fc8fb69e08efd867a86080d",
+   "reason": "imports certificates.\u00abRun-124\u00bb.VERIFICATION_CANDIDATE_V6, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run124.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "aa2314325026c95f9c9ec3ccc11cbb5193b06bb746d1e93f041b4cd46af1e817",
+   "reason": "imports certificates.\u00abRun-125\u00bb.VERIFICATION_CANDIDATE_V2, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run125.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "502362522237f678b86e23c279c868f268fe793441600dcdc27833e453fbe901",
+   "reason": "imports certificates.\u00abRun-126\u00bb.VERIFICATION_CANDIDATE, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run126.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "f3dd78f8f55603928b5fad3315697743b10efdade8e398b1729f8ea6aebdb938",
+   "reason": "imports certificates.\u00abRun-128\u00bb.VERIFICATION_CANDIDATE, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run128.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "36e9357786d92402b4d7a75e44a4801f3f9878d32db2546d9cdb16b2fd435cf5",
+   "reason": "imports certificates.\u00abRun-131\u00bb.VERIFICATION_CANDIDATE, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run131.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "16d4f77242d653b43af8c87eb58cfdb5383b0cae2f69136d0da02e85a6f87cd7",
+   "reason": "imports certificates.\u00abRun-132\u00bb.VERIFICATION_CANDIDATE_ATTEMPT_3, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run132.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "7c60c3b13c1f7d0ceb02934177d10ceb983470785ff60a004d2c23f2d5ee336a",
+   "reason": "imports certificates.\u00abRun-133\u00bb.VERIFICATION_CANDIDATE, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run133.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "c099ac46df6d19affc12e3c4175b704752ec3c5f0a9b5c811f0902a6bd10aa52",
+   "reason": "imports certificates.\u00abRun-135\u00bb.VERIFICATION_CANDIDATE, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run135.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "10e1e36a210ad1870c5fc793adc114d094317b7baa68e41c844e81b1ca08fb14",
+   "reason": "imports certificates.\u00abRun-137\u00bb.VERIFICATION_CANDIDATE, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run137.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "9c9ad6d00c555b3c8f723a14298f5765dab5adf92862644b7f1c3a9327293d75",
+   "reason": "imports certificates.\u00abRun-138\u00bb.VERIFICATION_CANDIDATE, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run138.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
+   "fingerprint": "070b91d0052fecbf79ef887e42bac9c4ee23e12836fa111afae479f80b941df9",
+   "reason": "imports certificates.\u00abRun-139\u00bb.VERIFICATION_CANDIDATE, which is not a published canon module",
+   "recheck": true,
+   "rid": "canon:repairs/Run139.lean",
+   "source_repo": "jdhart81/viridis-canon",
+   "source_run": ""
+  },
+  {
    "fingerprint": "b02f153d901b25cefff6a28e272ff5c7932d95267bbcf151c1da597f9d85a03b",
    "reason": "the deposit holds more than one proof file",
    "recheck": true,
@@ -222,5 +342,5 @@
   }
  ],
  "schema": "ecolib-held/1",
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

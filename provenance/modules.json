@@ -2519,6 +2519,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.34.0",
+   "certification": {
+    "evidence": "runs/2026-12-24_P27/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P27.NetRegenerative"
+   },
+   "deps": [],
+   "domain": "Foundations",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P27/NetRegenerative.lean",
+     "sha256": "c8c1a36c959e69d5981358bbb028ddc40398eb86b0e26c22d29fdf1fc6bbae60"
+    },
+    {
+     "file": "runs/2026-12-24_P27/proofs/P27.NetRegenerative.lean",
+     "sha256": "541d7837a271f8e15a8da341582273f09deb8a26310dddad833c8f8f503cc258"
+    }
+   ],
+   "fingerprint": "1bceb62a7722a29495794fe7895e5580dbd62d04ca28dcd56c2bbd45ac2d965e",
+   "intelligence_bound_conjecture": true,
+   "kind": "record",
+   "module": "EcoLib.Foundations.P27NetRegenerative",
+   "public_since": "2026-12-24",
+   "rid": "record:P27.NetRegenerative",
+   "schema": "ecolib-module/1",
+   "sha256": "37397f61c6aa2e9a1e36aff713cd8abec6f91362fcd6559d49110e7904e6ca06",
+   "source_commit": "c402bafb282a2a26d62765994fbf0642ae6d5186",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-24_P27",
+   "theorems": 4,
+   "title": "The Compute-Regeneration Ledger, III: A Lean Proof of the Minimum Regenerative Investment that Offsets Compute",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.23.0",
    "certification": {
     "evidence": "runs/2026-12-13_P29a49127917069/certification.json",
@@ -5442,6 +5478,6 @@
   }
  ],
  "schema": "ecolib-module/1",
- "updated": "2026-12-24",
- "version": "0.33.0"
+ "updated": "2026-12-25",
+ "version": "0.34.0"
 }

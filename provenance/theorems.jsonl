@@ -1523,6 +1523,10 @@
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P27BitBudget", "name": "ViridisStatements.P27.BitBudget.Proof.le_maxBits", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P27BitBudget", "name": "ViridisStatements.P27.BitBudget.Proof.main", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P27BitBudget", "name": "ViridisStatements.P27.BitBudget.Proof.maxBits_two_mul", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P27NetRegenerative", "name": "ViridisStatements.P27.NetRegenerative.Proof.anti_rate", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P27NetRegenerative", "name": "ViridisStatements.P27.NetRegenerative.Proof.main", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P27NetRegenerative", "name": "ViridisStatements.P27.NetRegenerative.Proof.mono_energy", "schema": "ecolib-theorem/1", "stated": true}
+{"axioms": ["Classical.choice", "Quot.sound", "propext"], "module": "EcoLib.Foundations.P27NetRegenerative", "name": "ViridisStatements.P27.NetRegenerative.Proof.threshold", "schema": "ecolib-theorem/1", "stated": true}
 {"axioms": [], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Acct.mk.inj", "schema": "ecolib-theorem/1", "stated": false}
 {"axioms": ["propext"], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Acct.mk.injEq", "schema": "ecolib-theorem/1", "stated": false}
 {"axioms": [], "module": "EcoLib.Foundations.P29KindSeparatedCover", "name": "ViridisStatements.P29.KindSeparatedCover.Acct.mk.sizeOf_spec", "schema": "ecolib-theorem/1", "stated": false}

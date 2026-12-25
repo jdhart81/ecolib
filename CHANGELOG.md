@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.34.0 (2026-12-25)
+
+Added 1 module (4 theorems):
+
+- `EcoLib.Foundations.P27NetRegenerative` (2026-12-24_P27)
+
+Held 15: canon:repairs/Run120.lean (imports certificates.«Run-120».VERIFICATION_CANDIDATE_V4, which is not a published canon module); canon:repairs/Run121.lean (imports certificates.«Run-121».VERIFICATION_CANDIDATE, which is not a published canon module); canon:repairs/Run122.lean (imports certificates.«Run-122».VERIFICATION_CANDIDATE_ATTEMPT_5, which is not a published canon module); canon:repairs/Run123.lean (imports certificates.«Run-123».VERIFICATION_CANDIDATE_ATTEMPT_4, which is not a published canon module); canon:repairs/Run124.lean (imports certificates.«Run-124».VERIFICATION_CANDIDATE_V6, which is not a published canon module); canon:repairs/Run125.lean (imports certificates.«Run-125».VERIFICATION_CANDIDATE_V2, which is not a published canon module); canon:repairs/Run126.lean (imports certificates.«Run-126».VERIFICATION_CANDIDATE, which is not a published canon module); canon:repairs/Run128.lean (imports certificates.«Run-128».VERIFICATION_CANDIDATE, which is not a published canon module); canon:repairs/Run131.lean (imports certificates.«Run-131».VERIFICATION_CANDIDATE, which is not a published canon module); canon:repairs/Run132.lean (imports certificates.«Run-132».VERIFICATION_CANDIDATE_ATTEMPT_3, which is not a published canon module); canon:repairs/Run133.lean (imports certificates.«Run-133».VERIFICATION_CANDIDATE, which is not a published canon module); canon:repairs/Run135.lean (imports certificates.«Run-135».VERIFICATION_CANDIDATE, which is not a published canon module); canon:repairs/Run137.lean (imports certificates.«Run-137».VERIFICATION_CANDIDATE, which is not a published canon module); canon:repairs/Run138.lean (imports certificates.«Run-138».VERIFICATION_CANDIDATE, which is not a published canon module); canon:repairs/Run139.lean (imports certificates.«Run-139».VERIFICATION_CANDIDATE, which is not a published canon module)
+
 ## 0.33.0 (2026-12-24)
 
 Added 1 module (5 theorems):
