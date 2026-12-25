@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.35.0 (2026-12-25)
+
+Added 1 module (5 theorems):
+
+- `EcoLib.Ecosystems.P2SymbioticSurplus` (2026-12-25_P2)
+
 ## 0.34.0 (2026-12-25)
 
 Added 1 module (4 theorems):

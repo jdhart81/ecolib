@@ -58,6 +58,7 @@ import EcoLib.Ecosystems.JointMinimumFloor
 import EcoLib.Ecosystems.KSCT
 import EcoLib.Ecosystems.MutualisticAttestation
 import EcoLib.Ecosystems.MutualisticInference
+import EcoLib.Ecosystems.P2SymbioticSurplus
 import EcoLib.Ecosystems.ReciprocalRescue
 import EcoLib.Ecosystems.ResponseAdjustedAlignment
 import EcoLib.Ecosystems.SharedVerificationOverhead

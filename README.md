@@ -2,7 +2,7 @@
 
 **Part of [Viridis Conservation](https://viridisconservation.com).** Read the research findings at [viridisconservation.com/findings](https://viridisconservation.com/findings).
 
-EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.34.0 holds 169 modules and 2056 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
+EcoLib is a Lean 4 library of machine-checked results from Viridis conservation science, built on Mathlib. Version 0.35.0 holds 170 modules and 2061 theorems. A daily job adds newly certified results after checking each one in a network-less sandbox.
 
 The [Eco-Lean Bench](https://huggingface.co/datasets/viridis-research/eco-lean-bench) is the companion AI benchmark (the same kind of results with the proofs removed). EcoLib is the library you import: the proofs themselves.
 
@@ -14,7 +14,7 @@ In your `lakefile.toml`:
 [[require]]
 name = "ecolib"
 git = "https://github.com/jdhart81/ecolib"
-rev = "v0.34.0"
+rev = "v0.35.0"
 ```
 
 Then `import EcoLib` for everything, or one module, for example `import EcoLib.Alignment.CertificationComplexity`. EcoLib pins Lean `v4.28.0` and Mathlib `8f9d9cff6bd7`; run `lake exe cache get` before building.
@@ -53,7 +53,7 @@ The Intelligence Bound (dI/dt <= P*D/(k_B T ln 2)) is a conjecture. Theorems her
 | Monitoring, detection and early warning (`EcoLib.Monitoring`) | 6 | 119 |
 | Learning, cognition and attention (`EcoLib.Learning`) | 16 | 165 |
 | Alignment, verification and safety of decision systems (`EcoLib.Alignment`) | 17 | 452 |
-| Ecosystem services, mutualism and Gaian systems (`EcoLib.Ecosystems`) | 18 | 143 |
+| Ecosystem services, mutualism and Gaian systems (`EcoLib.Ecosystems`) | 19 | 148 |
 | Thermodynamic speed limits and dissipation (`EcoLib.Thermodynamics`) | 14 | 123 |
 | Combinatorial and analytic foundations (`EcoLib.Foundations`) | 29 | 284 |
 
@@ -203,6 +203,7 @@ The Intelligence Bound (dI/dt <= P*D/(k_B T ln 2)) is a conjecture. Theorems her
 - `EcoLib.Ecosystems.KSCT`. 4 theorems; source jdhart81/viridis-canon series/KSCT.lean.
 - `EcoLib.Ecosystems.MutualisticAttestation`: Mutualistic attestation — attester throughput speed limit. 19 theorems; source jdhart81/viridis-canon MutualisticAttestation.lean.
 - `EcoLib.Ecosystems.MutualisticInference` (conjecture-conditional). 6 theorems; source jdhart81/viridis-canon series/MutualisticInference.lean.
+- `EcoLib.Ecosystems.P2SymbioticSurplus`: Re-certifying the Live Viridis OS Decision Kernels: A Lean Proof of the Symbiotic Surplus Core (conjecture-conditional). 5 theorems; source jdhart81/viridis-research 2026-12-25_P2.
 - `EcoLib.Ecosystems.ReciprocalRescue`. 7 theorems; source jdhart81/viridis-canon Run-153.
 - `EcoLib.Ecosystems.ResponseAdjustedAlignment`. 5 theorems; source jdhart81/viridis-canon series/RAAC/ResponseAdjustedAlignment.lean.
 - `EcoLib.Ecosystems.SharedVerificationOverhead`. 8 theorems; source jdhart81/viridis-canon Run-155.

@@ -6,7 +6,7 @@ authors:
   - family-names: Hart
     given-names: Justin D.
     affiliation: Viridis LLC
-version: "0.34.0"
+version: "0.35.0"
 date-released: "2026-12-25"
 license: Apache-2.0
 repository-code: "https://github.com/jdhart81/ecolib"

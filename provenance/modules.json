@@ -1916,6 +1916,42 @@
    "wrapped_in": ""
   },
   {
+   "added_in": "0.35.0",
+   "certification": {
+    "evidence": "runs/2026-12-25_P2/certification.json",
+    "provider": "ENGINE_V3_VERIFY",
+    "public_receipt": true,
+    "statement_id": "P2.SymbioticSurplus"
+   },
+   "deps": [],
+   "domain": "Ecosystems",
+   "empirical_validation": "",
+   "files": [
+    {
+     "file": "lean/ViridisStatements/P2/SymbioticSurplus.lean",
+     "sha256": "a0ecdf707b32a7ec608a7d454b51f84bfeaf02c3f722847f5cefcb136dd1dda1"
+    },
+    {
+     "file": "runs/2026-12-25_P2/proofs/P2.SymbioticSurplus.lean",
+     "sha256": "00e01ee7b7c4e2343184271988d95a022c8444550f05ef340c9d95d7840113e7"
+    }
+   ],
+   "fingerprint": "2e7aef89bdf3f24cfedaab30228bff77038c0408a7bbbe6714b9f3c216a86db5",
+   "intelligence_bound_conjecture": true,
+   "kind": "record",
+   "module": "EcoLib.Ecosystems.P2SymbioticSurplus",
+   "public_since": "2026-12-25",
+   "rid": "record:P2.SymbioticSurplus",
+   "schema": "ecolib-module/1",
+   "sha256": "ea8a1f403ff8affee5723c7f43d2777c4eb6167c12fa4330a95d51ab743bd9cd",
+   "source_commit": "9d36f3eb8718da4893d98d1f5ac34e2f77331c36",
+   "source_repo": "jdhart81/viridis-research",
+   "source_run": "2026-12-25_P2",
+   "theorems": 5,
+   "title": "Re-certifying the Live Viridis OS Decision Kernels: A Lean Proof of the Symbiotic Surplus Core",
+   "wrapped_in": ""
+  },
+  {
    "added_in": "0.1.0",
    "certification": {
     "evidence": "series/RRFG/COMPARATOR_SUMMARY.md",
@@ -5479,5 +5515,5 @@
  ],
  "schema": "ecolib-module/1",
  "updated": "2026-12-25",
- "version": "0.34.0"
+ "version": "0.35.0"
 }
